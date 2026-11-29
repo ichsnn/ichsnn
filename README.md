@@ -5,7 +5,7 @@
 
 <!-- <p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ichsnn" alt="ichsnn" /></a> </p> -->
 
-<p align="center">🌱 I’m currently learning <b>Android Development</b></p>
+<!-- <p align="center">🌱 I’m currently learning <b>Android Development</b></p> -->
 <p align="center">👨‍💻 All of my projects are available at <a href="https://www.github.com/ichsnn">Github</a></p>
 <p align="center">💬 Ask me about <b>react, nextjs</b></p>
 <p align="center">⚡ Fun fact <b>I'm secretly Avatar... but don't tell anyone</b></p>
