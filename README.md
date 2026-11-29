@@ -3,7 +3,7 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=ichsnn&label=Profile%20views&color=0e75b6&style=flat" alt="ichsnn" /> </p>
 
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ichsnn" alt="ichsnn" /></a> </p>
+<!-- <p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ichsnn" alt="ichsnn" /></a> </p> -->
 
 <p align="center">🌱 I’m currently learning <b>Android Development</b></p>
 <p align="center">👨‍💻 All of my projects are available at <a href="https://www.github.com/ichsnn">Github</a></p>
