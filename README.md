@@ -23,5 +23,6 @@
 <h3 align="center">Support:</h3>
 <p align="center"><a href="https://ko-fi.com/ichsnn"> <img align="center" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="ichsnn" /></a></p><br><br>
 <p align="center">&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ichsnn&show_icons=true&locale=en" alt="ichsnn" /></p>
-<p align="center"> <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ichsnn&" alt="ichsnn" /></p>
+<p align="center"><img align="center" src="https://streak-stats.demolab.com?user=ichsnn&timezone=Asia%2FJakarta" alt="ichsnn" /></p>
 <p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ichsnn&show_icons=true&locale=en&layout=compact" alt="ichsnn" /></p>
+
